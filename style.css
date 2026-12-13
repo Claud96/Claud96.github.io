@@ -258,3 +258,52 @@ main img {
         text-align: center;
     }
 }
+
+/* ===== WHOLE PAGE FLOATS ON A CARD ===== */
+html {
+    background-color: #f3eefa;
+    overflow-y: auto;
+}
+body {
+    background-color: #ffffff;
+    max-width: 1100px;
+    margin: 5vh auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(60, 40, 90, 0.35);    
+    overflow: hidden;
+}
+@media only screen and (max-width: 775px) {
+    body {
+        margin: 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+/* ===== CENTERED HOMEPAGE INTRO ===== */
+#intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 4rem 2rem;
+}
+#intro .profile-photo {
+    float: none;
+    shape-outside: none;
+    margin: 0;
+    flex-shrink: 0;
+}
+.intro-text {
+    text-align: left;
+}
+@media only screen and (max-width: 775px) {
+    #intro {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .intro-text {
+        text-align: center;
+    }
+}
+
+
